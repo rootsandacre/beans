@@ -296,9 +296,11 @@ main { display: grid; align-content: center; min-width: 0; }
   font-weight: 600;
   font-size: clamp(14px, 1.9vh, 17px);
 }
-.tile--tokopedia .tile__badge { background: var(--ra-cream);    color: var(--ra-green-dark); }
-.tile--shopee    .tile__badge { background: var(--ra-apricot);  color: var(--ra-green-dark); }
-.tile--whatsapp  .tile__badge { background: var(--ra-whatsapp); color: #fff; }
+.tile--tokopedia .tile__badge,
+.tile--shopee    .tile__badge,
+.tile--whatsapp  .tile__badge { background: var(--ra-cream); }
+/* Marketplace logos, in their official colours: never recolour them */
+.tile__badge img { width: 62%; height: 62%; object-fit: contain; }
 .tile--bar-lab   .tile__badge { background: var(--ra-gold);     color: var(--ra-green-dark); }
 .tile--playlists .tile__badge { background: var(--ra-cream);    color: var(--ra-green-dark); }
 
@@ -570,7 +572,7 @@ main { display: grid; align-content: center; min-width: 0; }
     <nav class="tiles" aria-label="Where to buy and how to visit">
         <a class="tile tile--tokopedia" href="https://www.tokopedia.com/roots-and-acre" style="--i:1" data-dest="tokopedia">
           <span class="tile__rule" aria-hidden="true"></span>
-          <span class="tile__badge" aria-hidden="true">T</span>
+          <span class="tile__badge" aria-hidden="true"><img src="/assets/brands/tokopedia.png" alt="" /></span>
           <span class="tile__body">
             <span class="tile__title">Tokopedia</span>
             <span class="tile__sub">This week’s lots, delivered</span>
@@ -579,7 +581,7 @@ main { display: grid; align-content: center; min-width: 0; }
         </a>
         <a class="tile tile--shopee" href="https://shopee.co.id/rootsandacre" style="--i:2" data-dest="shopee">
           <span class="tile__rule" aria-hidden="true"></span>
-          <span class="tile__badge" aria-hidden="true">S</span>
+          <span class="tile__badge" aria-hidden="true"><img src="/assets/brands/shopee.svg" alt="" /></span>
           <span class="tile__body">
             <span class="tile__title">Shopee</span>
             <span class="tile__sub">Same lots, same freshness</span>
@@ -588,7 +590,7 @@ main { display: grid; align-content: center; min-width: 0; }
         </a>
         <a class="tile tile--whatsapp" href="https://wa.me/6287870702024?text=Hi%20Roots%20%26%20Acre!%20I%E2%80%99d%20like%20to%20order%20some%20coffee.%20Could%20you%20help%20me%20pick%20this%20week%E2%80%99s%20lot%3F" style="--i:3" data-dest="whatsapp">
           <span class="tile__rule" aria-hidden="true"></span>
-          <span class="tile__badge" aria-hidden="true">W</span>
+          <span class="tile__badge" aria-hidden="true"><img src="/assets/brands/whatsapp.svg" alt="" /></span>
           <span class="tile__body">
             <span class="tile__title">WhatsApp</span>
             <span class="tile__sub">Not sure what to pick? Ask us</span>
